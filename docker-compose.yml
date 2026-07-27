@@ -1,0 +1,37 @@
+services:
+  nginx:
+    image: nginx:latest
+    container_name: bitrix_nginx
+    ports:
+      - "8588:80"
+    volumes: 
+      - ./site:/opt/www
+      - ./docker/nginx:/etc/nginx
+    depends_on:
+      - php
+
+  php:
+    image: quay.io/bitrix24/php:8.2.32-fpm-v1-alpine
+    container_name: bitrix_php
+    volumes:
+      - ./site:/opt/www
+      - ./docker/php/php.ini:/usr/local/etc/php/conf.d/custom.ini
+    depends_on:
+      - mysql
+
+  mysql:
+    image: mysql:8.0
+    container_name: bitrix_mysql
+    environment:
+      #example
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: bitrix
+      MYSQL_USER: bitrix
+      MYSQL_PASSWORD: bitrix
+    volumes:
+      - mysql_data:/var/lib/mysql
+      - ./database/dump.sql:/docker-entrypoint-initdb.d/dump.sql
+
+
+volumes:
+  mysql_data:

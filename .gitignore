@@ -1,0 +1,45 @@
+# =====================
+# OS
+# =====================
+.DS_Store
+Thumbs.db
+
+
+# =====================
+# IDE
+# =====================
+.idea/
+.vscode/
+
+
+# =====================
+# Environment
+# =====================
+.env
+
+
+# =====================
+# Docker
+# =====================
+mysql_data/
+docker/mysql_data/
+
+
+# =====================
+# Bitrix cache
+# =====================
+
+site/bitrix/cache/
+site/bitrix/managed_cache/
+site/bitrix/stack_cache/
+site/bitrix/html_pages/
+
+site/upload/resize_cache/
+
+
+# =====================
+# Temporary files
+# =====================
+
+*.tmp
+*.swp
