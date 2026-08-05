@@ -1,0 +1,30 @@
+.breadcrumbs {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 10px;
+}
+.breadcrumbs .breadcrumbs-item {
+  position: relative;
+  color: var(--text-disable);
+}
+.breadcrumbs .breadcrumbs-item a:hover {
+  color: var(--text-main);
+}
+.breadcrumbs .breadcrumbs-item:not(:first-child) {
+  margin-left: 13px;
+}
+.breadcrumbs .breadcrumbs-item:not(:first-child)::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: -14px;
+  transform: translateY(-50%);
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--text-disable);
+}
+.breadcrumbs .breadcrumbs-item:last-child {
+  color: var(--text-main);
+}

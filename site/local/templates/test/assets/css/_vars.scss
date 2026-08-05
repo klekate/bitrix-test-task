@@ -1,0 +1,57 @@
+/* Colors */
+:root {
+    --text-main: #000; //used
+    --text-main-contrast: rgba(255, 255, 255, 1); //used
+    --text-body: rgba(0, 0, 0, 0.8);
+    --text-caption: rgba(0, 0, 0, 0.4); //used
+    --text-link: rgba(59, 103, 219, 1); //used
+    --text-link-hover: rgba(41, 76, 167, 1);
+    --text-negative: rgba(215, 32, 43, 1);
+    --text-positive: rgba(130, 180, 67, 1); //used
+    --text-disable: rgba(0, 0, 0, 0.24); //used
+
+    --bg-main: rgba(255, 255, 255, 1); //used
+    --bg-secondary: rgba(244, 244, 244, 1); //used
+    --bg-button: rgba(1, 1, 1, 1); //used
+    --bg-button-hover: rgba(55, 55, 55, 1); //used
+    --bg-button-light: rgba(243, 243, 243, 1); //used
+
+    --border-main: rgba(0, 0, 0, 0.08); //used
+    --border-secondary: rgba(0, 0, 0, 0.12); //used
+    --border-control: rgba(0, 0, 0, 0.12); //used
+    --border-link: rgba(48, 93, 209, 0.24); //used
+    --border-link-hover: rgba(41, 76, 167, 0.32); //used
+    --border-checkbox: rgba(0, 0, 0, 0.24); //used
+    --border-link-main: rgba(0, 0, 0, 0.16); //used
+    --border-input: rgba(0, 0, 0, 0.12); //used
+    --border-input-error: rgba(215, 32, 43, 1);
+
+    /* Typography */
+    --font-family: "Inter", sans-serif;
+    
+
+    /* Layout */
+    --container-width: 1344px;
+    // $container-padding: 20px;
+
+    /* Sizes */
+    --mg-main-top: 16px;
+    --mg-main-bottom: 48px;
+    --mg-header-bottom: 48px;
+
+    --h-input-L: 72px;
+    --h-text-area-L: 136px;
+
+    --pad-h-btn-L: 24px; //used
+    --pad-h-btn-M: 16px; //used
+    --pad-w-text-L: 28px; //used
+    --pad-w-icon-L: 24px; //used
+    --pad-w-text-M: 20px; //used
+    --pad-w-icon-M: 16px; //used
+
+    --rad-s: 8px;
+    --rad-m: 12px;
+    --rad-l: 16px;
+
+}
+

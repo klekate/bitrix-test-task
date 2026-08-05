@@ -1,0 +1,14 @@
+ul.left-menu {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 16px;
+    margin: 0;
+    padding: 0;
+    a {
+        color: var(--text-main);
+        &:hover {
+            text-decoration: none;
+        } 
+    }
+}

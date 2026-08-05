@@ -1,0 +1,22 @@
+.header-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 36px;
+    height: 88px;
+    border-bottom: 1px solid var(--border-main);
+    padding: 24px 0;
+    margin-bottom: 30px;
+    .header-menu {
+        flex-grow: 1;
+    } 
+    .header-basket {
+        width: 56px;
+        height: 56px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border: 1px solid var(--border-control);
+        border-radius: var(--rad-s);
+    }
+}

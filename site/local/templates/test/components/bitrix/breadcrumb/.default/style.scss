@@ -1,0 +1,36 @@
+.breadcrumbs {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 10px;
+    .breadcrumbs-item {
+        position: relative;
+        color: var(--text-disable);
+     
+        a:hover {
+            color: var(--text-main);
+        }
+        &:not(:first-child) {
+            margin-left: 13px;
+            &::before {
+                content: '';
+                position: absolute;
+                top: 50%;
+                left: -14px;
+                transform: translateY(-50%);
+                width: 6px;
+                height: 6px;
+                
+                border-radius: 50%;
+                background-color: var(--text-disable);
+            }
+
+        }
+        &:last-child {
+            color: var(--text-main);
+        }
+        
+        
+    }
+    
+}

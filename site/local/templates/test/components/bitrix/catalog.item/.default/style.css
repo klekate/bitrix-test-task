@@ -1,0 +1,108 @@
+.product-item {
+  border: 1px solid var(--border-main);
+  border-radius: var(--rad-l);
+  padding: 16px;
+  background-color: var(--bg-main);
+}
+.product-item .image-wrapper {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 215px;
+  margin-bottom: 18px;
+}
+.product-item .item-label div {
+  padding: 2px 6px;
+  background-color: var(--bg-button);
+  color: var(--text-main-contrast);
+}
+.product-item .product-item__img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: var(--rad-s);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+.product-item .in-stock {
+  margin-bottom: 18px;
+  color: var(--text-disable);
+}
+.product-item .in-stock.active {
+  color: var(--text-positive);
+}
+.product-item .item-name {
+  color: var(--text-main);
+  margin-bottom: 6px;
+}
+.product-item .item-name a:hover {
+  color: var(--text-main);
+}
+.product-item .item-price {
+  display: flex;
+  justify-content: start;
+  align-items: end;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+.product-item .item-price .item__price-old {
+  color: var(--text-caption);
+  text-decoration: line-through;
+}
+.product-item .product-item-scu-block {
+  height: 0;
+  overflow: hidden;
+}
+.product-item .item__btn {
+  width: 100%;
+}
+
+/*Label*/
+.product-item-label-text,
+.product-item-label-ring {
+  position: absolute;
+  z-index: 15;
+}
+
+.product-item-label-top {
+  top: 8px;
+}
+
+.product-item-label-center {
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.product-item-label-center > div {
+  text-align: center;
+}
+
+.product-item-label-left {
+  left: 8px;
+}
+
+.product-item-label-left > div {
+  text-align: left;
+}
+
+.product-item-label-bottom {
+  bottom: -5px;
+}
+
+.product-item-label-middle {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.product-item-label-right {
+  right: -5px;
+}
+
+.product-item-label-right > div {
+  text-align: right;
+}
+
+.product-item-label-center.product-item-label-middle {
+  transform: translateY(-50%) translateX(-50%);
+}

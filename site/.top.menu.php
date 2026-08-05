@@ -1,46 +1,39 @@
 <?if(!defined("B_PROLOG_INCLUDED") || B_PROLOG_INCLUDED!==true)die();
 $aMenuLinks = Array(
 	Array(
-		"Как купить", 
-		"about/howto/", 
+		"Главная", 
+		"/", 
 		Array(), 
 		Array(), 
 		"" 
 	),
 	Array(
-		"Доставка", 
-		"about/delivery/", 
+		"Каталог", 
+		"catalog/", 
 		Array(), 
 		Array(), 
 		"" 
 	),
 	Array(
-		"О магазине", 
-		"about/", 
+		"Блог", 
+		"blog/", 
 		Array(), 
 		Array(), 
 		"" 
 	),	
 	Array(
-		"Гарантия", 
-		"about/guaranty/", 
+		"Контакты", 
+		"contacts/", 
 		Array(), 
 		Array(), 
 		"" 
-	),
-	Array(
-		"Контакты",
-		"about/contacts/",
-		Array(),
-		Array(),
-		""
-	),
-	Array(
-		"Мой кабинет",
-		"personal/",
-		Array(),
-		Array(),
-		"\$USER->IsAuthorized()"
-	),
+	)
+	// Array(
+	// 	"Мой кабинет",
+	// 	"personal/",
+	// 	Array(),
+	// 	Array(),
+	// 	"\$USER->IsAuthorized()"
+	// ),
 );
 ?>

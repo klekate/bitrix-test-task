@@ -14,6 +14,7 @@
 use Bitrix\Iblock\SectionPropertyTable;
 
 $this->setFrameMode(true);
+var_dump($arResult);
 
 $templateData = array(
 	'TEMPLATE_THEME' => $this->GetFolder().'/themes/'.$arParams['TEMPLATE_THEME'].'/colors.css',

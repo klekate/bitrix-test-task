@@ -1,0 +1,28 @@
+.footer {
+    padding: 30px 20px;
+    margin-top: 88px;
+    background-color: var(--bg-secondary);
+
+    .footer-logo {
+        border-bottom: 1px solid var(--border-secondary);
+        padding-bottom: 32px;
+        margin-bottom: 25px;
+    }
+    .footer-info {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 25px;
+        .footer__link {
+            border-bottom: 1px dashed var(--border-link-main);
+            color: var(--text-caption);
+            &:hover {
+                border-bottom: 1px dashed var(--border-link-hover);
+            }
+        }
+        & > div {
+            flex-grow: 1;
+            text-align: right;
+        }
+    }
+}

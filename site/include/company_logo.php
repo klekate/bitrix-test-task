@@ -1,1 +1,1 @@
-<img src="/include/logo.png"  srcset="/include/logo_retina.png" alt="" />
+<img src="/include/logo.svg" alt="Логотип компании" />
