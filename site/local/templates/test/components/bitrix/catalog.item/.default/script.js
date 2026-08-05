@@ -168,7 +168,6 @@
 		this.brandProperty = false;
 
 		this.errorCode = 0;
-		console.log(arParams)
 
 		if (typeof arParams === 'object')
 		{
@@ -452,7 +451,6 @@
 			this.obPriceTotal = BX(this.visual.PRICE_TOTAL_ID);
 			if (!this.obPrice)
 			{
-				console.log('ERROR -16')
 				this.errorCode = -16;
 			}
 
@@ -493,11 +491,9 @@
 
 			if (this.productType === 3 && this.fullDisplayMode)
 			{
-				console.log(this.visual.TREE_ID)
 				if (this.visual.TREE_ID)
 				{
 					this.obTree = BX(this.visual.TREE_ID);
-					console.log('this.obTree', this.obTree)
 					if (!this.obTree)
 					{
 						this.errorCode = -256;
@@ -545,7 +541,6 @@
 					this.obSkuProps = BX(this.visual.DISPLAY_PROP_DIV);
 				}
 			}
-			console.log(this.errorCode)
 
 			if (this.errorCode === 0)
 			{
@@ -2055,7 +2050,6 @@
 			}
 
 			this.checkQuantityControls();
-			console.log(this.currentPrices, this.currentPriceSelected)
 
 			price = this.currentPrices[this.currentPriceSelected];
 
@@ -2348,7 +2342,6 @@
 					this.basketUrl = this.basketUrl.replace('#ID#', this.product.id.toString());
 					break;
 				case 3: // sku
-				console.log(this.offers, this.offerNum)
 					this.basketUrl = this.basketUrl.replace('#ID#', this.offers[this.offerNum].ID);
 					break;
 			}
